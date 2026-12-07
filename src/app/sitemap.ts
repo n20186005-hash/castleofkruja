@@ -1,6 +1,6 @@
 import { regionalLocales, regionalPlaces } from '@/i18n/regional';
 import { heritagePaths, heritageText } from '@/i18n/heritage';
-import { oldBazaarPath, halfDayPath, skanderbegPath, ethnographicPath } from '@/i18n/guide-paths';
+import { oldBazaarPath, halfDayPath, skanderbegPath, ethnographicPath, ethnographicInterpretationPath } from '@/i18n/guide-paths';
 import { MetadataRoute } from 'next';
 import { visitPath } from '@/i18n/visit-guide';
 import { routing } from '@/i18n/routing';
@@ -19,7 +19,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     oldBazaarPath,
     halfDayPath,
     skanderbegPath,
-    ethnographicPath
+    ethnographicPath,
+    ethnographicInterpretationPath
   ];
 
   for (const locale of routing.locales) {

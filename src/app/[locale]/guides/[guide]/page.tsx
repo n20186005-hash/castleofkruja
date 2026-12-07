@@ -7,9 +7,10 @@ import Header from '@/components/Header';
 import { GuideAbout, GuideVisitDetails } from '@/components/GuideDetail';
 import GuideFacts, { guideMaps, guideStops } from '@/components/GuideFacts';
 import { museumCopy } from '@/i18n/museum-copy';
+import interpretation from '@/data/ethnographic-interpretation.json';
 import Footer from '@/components/Footer';
 import { Link, routing, type Locale } from '@/i18n/routing';
-import { oldBazaarPath, halfDayPath, skanderbegPath, ethnographicPath } from '@/i18n/guide-paths';
+import { oldBazaarPath, halfDayPath, skanderbegPath, ethnographicPath, ethnographicInterpretationPath } from '@/i18n/guide-paths';
 import { krujeGuides } from '@/i18n/kruje-guides';
 import { visitGuide, visitPath } from '@/i18n/visit-guide';
 
@@ -137,6 +138,7 @@ export default async function KrujeGuidePage({ params }: Props) {
           )}
           <GuideVisitDetails locale={locale} kind={key} />
           <ul className="space-y-2 underline">
+            {key === 'ethnographic' && <li><Link href={ethnographicInterpretationPath}>{interpretation[locale].title}</Link></li>}
             <li><Link href={visitPath}>{tickets}</Link></li>
             <li>{key === 'bazaar'
               ? <Link href={halfDayPath}>{copy.half[0]}</Link>

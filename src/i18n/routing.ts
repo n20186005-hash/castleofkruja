@@ -1,5 +1,5 @@
 import { heritagePaths } from './heritage';
-import { oldBazaarPath, halfDayPath, skanderbegPath, ethnographicPath } from '@/i18n/guide-paths';
+import { oldBazaarPath, halfDayPath, skanderbegPath, ethnographicPath, ethnographicInterpretationPath } from '@/i18n/guide-paths';
 import { visitPath } from './visit-guide';
 import { defineRouting } from 'next-intl/routing';
 import { createNavigation } from 'next-intl/navigation';
@@ -20,6 +20,7 @@ export const routing = defineRouting({
     [halfDayPath]: halfDayPath,
     [skanderbegPath]: skanderbegPath,
     [ethnographicPath]: ethnographicPath,
+    [ethnographicInterpretationPath]: ethnographicInterpretationPath,
     '/privacy-policy': '/privacy-policy',
     '/terms-of-service': '/terms-of-service',
     '/cookie-settings': '/cookie-settings',
