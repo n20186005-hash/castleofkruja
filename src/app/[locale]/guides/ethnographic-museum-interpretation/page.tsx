@@ -45,7 +45,7 @@ function Paragraph({ text }: { text: string }) {
   return <p>{parts.map((part, i) => {
     const match = part.match(/^\[([^\]]+)\]\(([^)]*)\)$/);
     if (!match) return part;
-    return <Link key={i} href={ethnographicPath} className="underline">{match[1]}</Link>;
+    return <Link key={i} href={ethnographicPath} className="inline-block underline">{match[1]}</Link>;
   })}</p>;
 }
 
