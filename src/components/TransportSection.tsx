@@ -10,6 +10,7 @@ export default function TransportSection() {
     | {
         title: string;
         intro: string;
+        sourceLabel: string;
         transit: { title: string; duration: string; cost: string; steps: string[] };
         drive: { title: string; duration: string; cost: string; steps: string[]; note: string };
       }
@@ -114,6 +115,7 @@ export default function TransportSection() {
             </h3>
             <p className="mb-6" style={{ color: 'var(--text-secondary)' }}>{airport.intro}</p>
 
+            <p className="mb-6"><a className="underline" href="https://www.tirana-airport.com/en/transport-and-directions/15/By-Bus">{airport.sourceLabel}</a></p>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
               <AirportRoute
                 title={airport.transit.title}

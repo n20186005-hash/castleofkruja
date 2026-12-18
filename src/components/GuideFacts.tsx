@@ -1,3 +1,5 @@
+import arrival from '@/data/arrival-guidance.json';
+import ArrivalStops from './ArrivalStops';
 import { localVisit, localVisitDuration, minuteUnits } from '@/i18n/local-visit';
 import { Link, type Locale } from '@/i18n/routing';
 import { museumCopy } from '@/i18n/museum-copy';
@@ -75,6 +77,8 @@ export default function GuideFacts({ locale, kind }: { locale: Locale; kind: Gui
       <section className="space-y-3">
         <h2 className="font-display text-3xl font-semibold">{gettingThere}</h2>
         <p>{directions}</p>
+        <p data-arrival="approach">{arrival[locale].arrivals[kind]}</p>
+        <ArrivalStops locale={locale} compact />
       </section>
       <section className="space-y-3">
         <h2 className="font-display text-3xl font-semibold">{ratings}</h2>

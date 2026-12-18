@@ -169,6 +169,14 @@
       {
         "question": "Is de locatie toegankelijk voor rolstoelgebruikers?",
         "answer": "Vanwege het historische karakter van de locatie en de keienpaden kan de toegankelijkheid voor rolstoelgebruikers lastig zijn."
+      },
+      {
+        "question": "Is Krujë de naam van het kasteel of de stad?",
+        "answer": "Krujë is de stad; Kalaja e Krujës is het kasteel daarin. Kies kasteel of specifiek museum als laatste kaartbestemming."
+      },
+      {
+        "question": "Kan ik vanuit de bazaar direct een museum in?",
+        "answer": "Loop eerst naar de boogpoort en daarna via de museumborden naar de afzonderlijke ingang."
       }
     ]
   },
@@ -251,42 +259,43 @@
   "transport": {
     "title": "Hoe komt u er",
     "fromCenter": "Vanuit het centrum van Tirana",
-    "fromCenterDesc": "Ongeveer 45 minuten rijden of met de minibus (furgon) vanuit Tirana. Neem de SH1 noordwaarts, dan de SH38 direct naar Krujë.",
+    "fromCenterDesc": "Het museumcentrum verwijst busreizigers naar Tirana’s terminal Sheshi Shqiponja. Bevestig halte, bestemming Krujë en laatste terugrit.",
     "fromStation": "Vanuit het centrum van Krujë",
-    "fromStationDesc": "Een wandeling van 10–15 minuten de heuvel op door de historische Oude Bazaar langs de geplaveide voetgangersstraat naar de kasteelingang.",
+    "fromStationDesc": "Loop vanuit het centrum via de bazaar omhoog naar de boogpoort en volg daarna de borden van uw museum.",
     "fromAirport": "Vanaf de internationale luchthaven van Tirana",
-    "fromAirportDesc": "Ongeveer 30–40 minuten met taxi of huurauto. Neem de SH52 naar de SH1, dan de SH38.",
+    "fromAirportDesc": "Bekijk de actuele luchthavenbussen naar de regionale Zuid- en Noordterminal en bevestig de aansluiting naar Krujë.",
     "publicTransport": "Openbaar vervoer",
-    "publicTransportDesc": "Minibussen rijden dagelijks frequent tussen Tirana (noordterminal) en Krujë. De rit duurt ongeveer 1 uur.",
+    "publicTransportDesc": "Bevestig voor vertrek uit Tirana de vertrekplek, terugrit en aankomst in Krujë zelf of benodigde aansluitingen.",
     "walking": "Lopend",
-    "walkingDesc": "In het centrum van Krujë volgt u de borden ‘Kalaja' en loopt u door de bazaar. De afstand is zeer kort.",
+    "walkingDesc": "Volg de bazaar naar de boogpoort en daarna de museumborden. Houd rekening met keien en informeer vooraf naar toegankelijkheid.",
     "driving": "Met de auto",
-    "drivingDesc": "Volg de borden naar Krujë; er zijn verschillende betaalde parkeerplaatsen bij de kasteelingang en in het stadscentrum.",
+    "drivingDesc": "Volg parkeerborden en spreek zo nodig een geschikte uitstapplek af. Controleer de resterende wandeling naar poort en museum.",
     "airport": {
-      "title": "Vanaf de internationale luchthaven van Tirana (TIA) naar het kasteel",
-      "intro": "De internationale luchthaven Tirana Nënë Tereza (TIA) ligt ongeveer 18 km ten zuiden van Krujë. Er is geen directe openbare bus, dus de meeste bezoekers kiezen een aansluitende minibusroute of een taxi / huurauto.",
+      "title": "Aankomst op de luchthaven en verder reizen",
+      "intro": "Controleer de shuttle naar de regionale terminal en de bus naar Krujë apart voordat u een aansluiting kiest.",
       "transit": {
-        "title": "Met openbaar vervoer (goedkoop, ~2–2,5 uur)",
-        "duration": "Totale reistijd: ongeveer 2–2,5 uur",
-        "cost": "Geschatte kosten: ~600–900 ALL (ca. 6–9 €) per persoon",
+        "title": "Shuttle en bus naar Krujë",
+        "duration": "Bevestig beide vertrektijden",
+        "cost": "Controleer elk afzonderlijk tarief",
         "steps": [
-          "Stap 1 – Luchthavenshuttle: neem de Rinas Express-shuttlebus van de aankomsthal naar het centrum van Tirana (Skanderbegplein / Non-Stop-terminal). Vertrek ongeveer elke 30–60 min; de rit duurt ongeveer 40 min en kost ~300–400 ALL.",
-          "Stap 2 – Naar de noordterminal: vanuit het centrum neemt u een korte taxi of stadsbus naar de Tirana Noord Bus Terminal (Terminali i Autobusëve të Veriut). Reken ongeveer 10–15 minuten.",
-          "Stap 3 – Furgon naar Krujë: stap op de noordterminal in een furgon (gedeelde minibus) naar Krujë. De rit duurt ongeveer 1 uur en kost ~200–250 ALL.",
-          "Stap 4 – Lopend naar het kasteel: volg in het centrum van Krujë de borden ‘Kalaja' en loop door de bazaar ongeveer 10–15 minuten naar de kasteelingang."
+          "Bekijk op de luchthavensite de dienst naar de Zuid- en Noordterminal op uw aankomstdag.",
+          "Bevestig op de regionale terminal halte, bestemming Krujë en laatste terugrit.",
+          "Loop in Krujë door de bazaar naar de boogpoort.",
+          "Zoek achter de poort de eigen ingang van uw museum."
         ]
       },
       "drive": {
-        "title": "Met taxi of huurauto (~35–45 min)",
-        "duration": "Totale reistijd: ongeveer 35–45 minuten",
-        "cost": "Taxitarief: ongeveer 25–30 € (ca. 2.500–3.000 ALL); huurauto op eigen kosten",
+        "title": "Taxi of huurauto",
+        "duration": "Houd rekening met verkeer en laatste wandeling",
+        "cost": "Spreek vooraf prijs of huurvoorwaarden af",
         "steps": [
-          "Verlaat de luchthaven en neem de SH52 richting de SH1 (Tirana–Durrës-snelweg).",
-          "Volg de SH1 noordwaarts voorbij Vorë, dan de SH38-afslag richting Krujë.",
-          "Rij door op de SH38 de berg op naar Krujë; volg de borden ‘Kalaja' naar de parkeerplaatsen van het kasteel."
+          "Vertel de chauffeur welke kasteelaanloop of stadshalte u wilt.",
+          "Volg parkeerborden en spreek zo nodig een geschikte uitstapplek af.",
+          "Controleer de resterende wandeling naar poort en museum."
         ],
-        "note": "Wegopmerking: de SH38 is een bochtige bergweg met scherpe bochten en vrachtverkeer – rijd voorzichtig, vooral bij nat weer. Betaald parkeren is beschikbaar bij de kasteelingang en in het stadscentrum."
-      }
+        "note": "Bevestig uw toegangsbehoeften voor vertrek."
+      },
+      "sourceLabel": "Tirana Airport: actuele businformatie"
     }
   },
   "gallery": {

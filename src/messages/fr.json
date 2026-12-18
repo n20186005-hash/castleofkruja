@@ -169,6 +169,14 @@
       {
         "question": "Le site est-il accessible aux fauteuils roulants ?",
         "answer": "En raison du caractère historique du site et des chemins pavés de galets, l'accessibilité peut être difficile pour les utilisateurs de fauteuils roulants."
+      },
+      {
+        "question": "Krujë désigne-t-il la ville ou le château ?",
+        "answer": "Krujë est la ville ; Kalaja e Krujës est son château. Choisissez le château ou un musée précis pour le dernier trajet."
+      },
+      {
+        "question": "Peut-on entrer dans les musées directement depuis le bazar ?",
+        "answer": "Rejoignez d’abord la porte voûtée, puis les entrées distinctes en suivant le nom du musée choisi."
       }
     ]
   },
@@ -251,42 +259,43 @@
   "transport": {
     "title": "Comment s'y rendre",
     "fromCenter": "Du centre-ville de Tirana",
-    "fromCenterDesc": "Environ 45 minutes en voiture ou en minibus (furgon) depuis Tirana. Prenez la SH1 vers le nord, puis la SH38 directement vers Krujë.",
+    "fromCenterDesc": "Le centre muséal oriente les voyageurs vers le terminal Sheshi Shqiponja de Tirana. Confirmez arrêt, destination Krujë et dernier retour.",
     "fromStation": "Du centre de Krujë",
-    "fromStationDesc": "Une promenade de 10 à 15 minutes à pied jusqu'au château à travers le Vieux Bazar historique le long de la rue piétonne pavée.",
+    "fromStationDesc": "Du centre de Krujë, remontez le bazar vers la porte voûtée, puis suivez les panneaux du musée choisi.",
     "fromAirport": "De l'aéroport international de Tirana",
-    "fromAirportDesc": "Environ 30 à 40 minutes en taxi ou voiture de location. Prenez la SH52 vers la SH1, puis la SH38.",
+    "fromAirportDesc": "Consultez les liaisons actuelles de l’aéroport vers le terminal régional sud et nord, puis confirmez la correspondance pour Krujë.",
     "publicTransport": "Transports en commun",
-    "publicTransportDesc": "Des minibus circulent fréquemment chaque jour entre Tirana (terminal nord) et Krujë. Le trajet dure environ 1 heure.",
+    "publicTransportDesc": "Avant de quitter Tirana, confirmez le départ, le retour et l’arrivée à Krujë même ou la correspondance nécessaire.",
     "walking": "À pied",
-    "walkingDesc": "Dans le centre de Krujë, suivez les panneaux ‘Kalaja' et traversez le bazar. La distance est très courte.",
+    "walkingDesc": "Par le bazar, rejoignez la porte voûtée puis les panneaux du musée. Prévoyez les pavés et renseignez-vous sur l’accès.",
     "driving": "En voiture",
-    "drivingDesc": "Suivez les panneaux vers Krujë ; plusieurs parkings payants sont disponibles près de l'entrée du château et dans le centre-ville.",
+    "drivingDesc": "Suivez les parkings signalés et convenez d’une dépose adaptée si nécessaire. Vérifiez la marche jusqu’à la porte et au musée.",
     "airport": {
-      "title": "De l'aéroport international de Tirana (TIA) au château",
-      "intro": "L'aéroport international de Tirana Nënë Tereza (TIA) se trouve à environ 18 km au sud de Krujë. Il n'y a pas de bus public direct, la plupart des visiteurs choisissent donc une correspondance en minibus ou un taxi / voiture de location.",
+      "title": "Arrivée à l’aéroport et correspondance",
+      "intro": "Vérifiez séparément la navette vers le terminal régional et le bus pour Krujë avant de choisir la correspondance.",
       "transit": {
-        "title": "En transports en commun (économique, ~2–2,5 h)",
-        "duration": "Temps de trajet total : environ 2–2,5 heures",
-        "cost": "Coût estimé : ~600–900 ALL (environ 6–9 €) par personne",
+        "title": "Navette et bus pour Krujë",
+        "duration": "Confirmez les deux départs",
+        "cost": "Vérifiez chaque tarif",
         "steps": [
-          "Étape 1 – Navette aéroport : Prenez la navette Rinas Express du terminal d'arrivée vers le centre de Tirana (place Skanderbeg / terminal Non-Stop). Départs environ toutes les 30–60 min ; le trajet dure environ 40 min et coûte ~300–400 ALL.",
-          "Étape 2 – Atteindre le terminal nord : Du centre, prenez un court taxi ou bus urbain vers le Terminal nord de Tirana (Terminali i Autobusëve të Veriut). Comptez environ 10–15 minutes.",
-          "Étape 3 – Furgon pour Krujë : Au terminal nord, montez dans un furgon (minibus partagé) pour Krujë. Le trajet dure environ 1 heure et coûte ~200–250 ALL.",
-          "Étape 4 – Montez à pied jusqu'au château : Dans le centre de Krujë, suivez les panneaux ‘Kalaja' et traversez le bazar environ 10–15 minutes jusqu'à l'entrée du château."
+          "Consultez le site de l’aéroport pour le service vers le terminal sud et nord le jour d’arrivée.",
+          "Au terminal régional, confirmez arrêt, destination Krujë et dernier retour.",
+          "À Krujë, traversez le bazar à pied jusqu’à la porte voûtée.",
+          "Après la porte, cherchez l’entrée du musée choisi."
         ]
       },
       "drive": {
-        "title": "En taxi ou voiture de location (~35–45 min)",
-        "duration": "Temps de trajet total : environ 35–45 minutes",
-        "cost": "Tarif taxi : environ 25–30 € (environ 2 500–3 000 ALL) ; voiture de location à vos frais",
+        "title": "Taxi ou voiture de location",
+        "duration": "Prévoyez circulation et marche finale",
+        "cost": "Convenez du prix ou des conditions avant le départ",
         "steps": [
-          "Quittez l'aéroport et prenez la SH52 vers la SH1 (autoroute Tirana–Durrës).",
-          "Suivez la SH1 vers le nord au-delà de Vorë, puis la bifurcation SH38 signalée vers Krujë.",
-          "Continuez sur la SH38 jusqu'à Krujë ; suivez les panneaux ‘Kalaja' vers les parkings du château."
+          "Indiquez au conducteur l’accès du château ou l’arrêt en ville souhaité.",
+          "Suivez le stationnement signalé et convenez d’une dépose adaptée si besoin.",
+          "Vérifiez la marche restante vers la porte et le musée."
         ],
-        "note": "Note routière : la SH38 est une route de montagne sinueuse avec des virages serrés et du trafic de poids lourds – conduisez prudemment, surtout par temps humide. Un stationnement payant est disponible près de l'entrée du château et dans le centre-ville."
-      }
+        "note": "Confirmez vos besoins d’accès avant le trajet."
+      },
+      "sourceLabel": "Aéroport de Tirana : informations bus"
     }
   },
   "gallery": {

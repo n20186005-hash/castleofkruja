@@ -1,3 +1,4 @@
+import arrival from '@/data/arrival-guidance.json';
 import { guideDetail, guideLabels } from '@/i18n/guide-details';
 import { museumCopy } from '@/i18n/museum-copy';
 import type { Locale } from '@/i18n/routing';
@@ -22,6 +23,7 @@ export function GuideAbout({ locale, kind }: Props) {
 export function GuideVisitDetails({ locale, kind }: Props) {
   const [routeTitle, photoTitle, faqTitle] = guideLabels[locale];
   const { route, photo, faq: [question, answer] } = guideDetail(locale, kind);
+  const faqs = [[question, answer], ...arrival[locale].faqs[kind]];
   return (
     <>
       {kind !== 'tickets' && (
@@ -38,10 +40,10 @@ export function GuideVisitDetails({ locale, kind }: Props) {
       </section>
       <section className="space-y-3">
         <h2 className="font-display text-3xl font-semibold">{faqTitle}</h2>
-        <details className="rounded-xl border p-4" style={{ borderColor: 'var(--border-color)' }}>
-          <summary className="cursor-pointer font-semibold">{question}</summary>
-          <p className="mt-3">{answer}</p>
-        </details>
+        {faqs.map(([q, a]) => <details key={q} className="rounded-xl border p-4" style={{ borderColor: 'var(--border-color)' }}>
+          <summary className="cursor-pointer font-semibold">{q}</summary>
+          <p className="mt-3">{a}</p>
+        </details>)}
       </section>
     </>
   );

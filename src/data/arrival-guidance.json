@@ -1,0 +1,905 @@
+{
+  "en": {
+    "title": "Find the right entrance in Krujë",
+    "intro": "Krujë is the town; Kalaja e Krujës is the fortress above it. The Old Bazaar is the cobbled market street on the approach to the castle gate. Pass through the arched entrance for the castle grounds, then find the separate entrance of your chosen museum. The Skanderbeg Museum and the Ethnographic Museum in the Toptani house are two different stops.",
+    "labels": [
+      "Old Bazaar approach",
+      "Castle gate and grounds",
+      "Skanderbeg Museum entrance",
+      "Ethnographic Museum: Toptani house"
+    ],
+    "arrivals": {
+      "bazaar": "Start on Rruga Pazari Vjeter on the town side. Walk uphill through the market lane to the castle’s arched entrance; shop doorways are places to browse, not museum entrances.",
+      "half": "Use the bazaar as the approach to the castle, then choose the museum you most want to visit. Follow the outdoor signs between the two independent buildings and return through the market when it suits your onward journey.",
+      "skanderbeg": "Enter the castle through the arch after the bazaar. The museum centre places the Skanderbeg Museum to the left of the castle entrance. Follow its name to its own desk; the Ethnographic Museum has a different entrance.",
+      "ethnographic": "Go through the castle entrance, then use the Ethnographic Museum’s own map pin and signs for the Toptani house. Reach it along the open outdoor route; visiting the Skanderbeg Museum is not a prerequisite.",
+      "tickets": "The castle arch takes you into the fortress area. Choose the museum before joining a ticket queue and ask that museum about admission and last entry; a shop entrance or the castle gate is not the museum ticket desk."
+    },
+    "faqs": {
+      "bazaar": [
+        [
+          "Is the bazaar the same place as the castle?",
+          "It is the market street approaching the castle. The arched gateway marks the transition into the fortress grounds."
+        ],
+        [
+          "Which name should I use on the map?",
+          "Choose Old Bazaar of Kruja or Rruga Pazari Vjeter for the street, rather than a general Krujë town result."
+        ],
+        [
+          "Can I stop at shops on the way back?",
+          "Yes, plan browsing around individual shop hours and keep your museum’s last admission as the fixed part of the visit."
+        ],
+        [
+          "Does arriving at the bazaar mean I have reached a museum?",
+          "Continue to the castle gate, then follow the named museum’s own signs and entrance."
+        ],
+        [
+          "What should I ask about if steps are difficult?",
+          "Ask the museum centre about the entire approach from your arrival point, including cobbles, the castle entry and the museum route."
+        ]
+      ],
+      "half": [
+        [
+          "Do I need to visit the museums in a fixed order?",
+          "Choose the one you most want to see first, after checking its last admission. The outdoor approach links separate buildings."
+        ],
+        [
+          "What should I confirm before leaving Tirana?",
+          "Confirm the departure terminal, whether the bus reaches Krujë itself, and the last return with the operator."
+        ],
+        [
+          "Can I use the town name as the final walking destination?",
+          "Use the bazaar, castle or specific museum pin for the final leg; the town covers a larger area."
+        ],
+        [
+          "Does the walking link pass through the first museum?",
+          "Use the signed outdoor route within the fortress to find the other museum’s entrance."
+        ],
+        [
+          "Can I plan the whole route as step-free?",
+          "The museum centre reports stairs at the Historical Museum and limited wheelchair access at the Ethnographic Museum; ask about your complete route in advance."
+        ]
+      ],
+      "skanderbeg": [
+        [
+          "Where do I turn after the castle gate?",
+          "The museum centre describes the Skanderbeg Museum on the left of the castle entrance. Follow the museum signs to its entrance."
+        ],
+        [
+          "Is the equestrian monument in town the museum?",
+          "The town-centre monument is a separate stop. Use the full Skanderbeg Museum name and the castle location."
+        ],
+        [
+          "Do I enter through the Ethnographic Museum?",
+          "The two museums have their own entrances; follow the Skanderbeg Museum signs after entering the fortress."
+        ],
+        [
+          "What should a visitor with mobility needs check?",
+          "The museum centre describes stairs. Ask about the approach from your drop-off point and the exhibition areas you want to reach."
+        ],
+        [
+          "Can I continue to the bazaar after leaving?",
+          "Return via the castle’s public approach to the market street, allowing for the shops’ individual opening hours."
+        ]
+      ],
+      "ethnographic": [
+        [
+          "Which building should I look for?",
+          "Look for the Ethnographic Museum in the Toptani house, rather than the modern Skanderbeg Museum building."
+        ],
+        [
+          "Must I buy entry to Skanderbeg to reach this house?",
+          "Approach the Toptani house by the fortress’s outdoor route and check admission at the Ethnographic Museum’s own desk."
+        ],
+        [
+          "Which map result helps with the final approach?",
+          "Use Muzeu Etnografik Kruje, not just Krujë or Kruja Castle, then follow the current signs."
+        ],
+        [
+          "Does the castle gate lead directly into the house?",
+          "The gate enters the fortress area. Continue to the separate house-museum entrance."
+        ],
+        [
+          "Where do I check interpretation before planning my visit?",
+          "Use the existing museum interpretation guide, then ask the museum which displays and formats are available on your date."
+        ]
+      ],
+      "tickets": [
+        [
+          "Where should I ask about museum admission?",
+          "Go to the desk of the museum you have chosen, after entering the fortress. The outdoor gate and the bazaar are different parts of the visit."
+        ],
+        [
+          "Which visit should I put first when time is short?",
+          "Prioritise your preferred museum and confirm its last entry before spending time in the market."
+        ],
+        [
+          "Do shop opening times determine museum entry?",
+          "Each shop and each museum has its own arrangements; check the museum directly."
+        ],
+        [
+          "Does a museum map pin identify a parking space?",
+          "A pin identifies the attraction. Confirm signed parking or a suitable drop-off and the remaining walk separately."
+        ],
+        [
+          "What access details should I ask before paying?",
+          "Describe your mobility needs and ask about the approach, stairs and rooms you intend to visit before buying entry."
+        ]
+      ]
+    }
+  },
+  "zh": {
+    "title": "找对克鲁亚的入口",
+    "intro": "克鲁亚是城市；Kalaja e Krujës 是城堡。老巴扎是通往城门的石板市集街。穿过拱形入口后进入城堡区域，再找所选博物馆各自的入口。斯坎德培博物馆与托普塔尼宅邸内的民族志博物馆是两个独立参观地点。",
+    "labels": [
+      "老巴扎来路",
+      "城门与城堡区域",
+      "斯坎德培博物馆入口",
+      "民族志博物馆：托普塔尼宅邸"
+    ],
+    "arrivals": {
+      "bazaar": "从市中心一侧的 Rruga Pazari Vjeter 进入，沿市集石板路上坡到城堡拱门。沿街店门可停留浏览，博物馆入口还在城堡内。",
+      "half": "经老巴扎到城堡后，先选最想参观的一馆。按室外指示衔接两个独立馆舍，回程再根据返程安排逛市集。",
+      "skanderbeg": "经老巴扎穿过城堡拱门。馆方介绍斯坎德培馆位于城堡入口左侧，按馆名指示走到它自己的售票处；民族志馆另有入口。",
+      "ethnographic": "穿过城门后，使用民族志博物馆专属地图定位，按托普塔尼宅邸的指示走。沿当天开放的室外来路到达，无须先参观斯坎德培馆。",
+      "tickets": "城堡拱门通向城堡区域。排队前先选要参观的博物馆，向该馆售票处核对入馆与最晚入场；市集店门和城门各有不同用途。"
+    },
+    "faqs": {
+      "bazaar": [
+        [
+          "老巴扎就是城堡吗？",
+          "老巴扎是通往城堡的市集街，拱形城门标示进入城堡区域的位置。"
+        ],
+        [
+          "导航该搜哪个名称？",
+          "找 Old Bazaar of Kruja 或 Rruga Pazari Vjeter，避免只用范围较大的克鲁亚城市定位。"
+        ],
+        [
+          "可以回程再逛店吗？",
+          "可按各店营业时间安排，把想参观博物馆的最晚入场留作行程重点。"
+        ],
+        [
+          "到老巴扎是否就到了博物馆？",
+          "还要走到城门，再按所选博物馆的名称找它自己的入口。"
+        ],
+        [
+          "台阶会影响行程时，应先问什么？",
+          "向博物馆中心说明抵达点和需求，问清石板路、城门与馆内路线的完整通行安排。"
+        ]
+      ],
+      "half": [
+        [
+          "两馆必须按固定顺序参观吗？",
+          "核对最晚入场后，优先看最想参观的一馆；两个独立馆舍之间通过室外来路衔接。"
+        ],
+        [
+          "离开地拉那前先确认什么？",
+          "向营运方核对出发站、是否抵达克鲁亚市区，以及末班回程。"
+        ],
+        [
+          "最后一段步行可以只导航城市名称吗？",
+          "城市范围较大，最后一段请改用老巴扎、城堡或指定博物馆的地图定位。"
+        ],
+        [
+          "去第二馆要穿过第一馆内部吗？",
+          "沿城堡内当天开放的室外路线，按第二馆的名称找独立入口。"
+        ],
+        [
+          "整条路线可以直接按无台阶安排吗？",
+          "馆方说明历史馆有台阶、民族志馆轮椅通行受限；出发前应询问完整路线。"
+        ]
+      ],
+      "skanderbeg": [
+        [
+          "过城门后往哪边找？",
+          "馆方介绍斯坎德培馆在城堡入口左侧，继续按博物馆指示找入口。"
+        ],
+        [
+          "市中心骑马纪念像就是这座馆吗？",
+          "纪念像是另一个地点。导航时核对斯坎德培博物馆全名与城堡内的位置。"
+        ],
+        [
+          "要从民族志馆进入吗？",
+          "两馆各有入口，进城堡后跟随斯坎德培馆的指示。"
+        ],
+        [
+          "有通行需求应先确认什么？",
+          "馆方说明路线有台阶；出发前询问从下车点到想看展区的具体安排。"
+        ],
+        [
+          "出馆后可以继续逛老巴扎吗？",
+          "沿城堡公共来路返回市集街，再按各店营业时间安排停留。"
+        ]
+      ],
+      "ethnographic": [
+        [
+          "应认哪座馆舍？",
+          "找托普塔尼宅邸内的民族志博物馆，与现代斯坎德培馆舍区分。"
+        ],
+        [
+          "要先买斯坎德培馆门票才能到宅邸吗？",
+          "沿城堡室外来路到托普塔尼宅邸，在民族志馆自己的售票处核对入馆。"
+        ],
+        [
+          "最后一段用哪个地图结果？",
+          "使用 Muzeu Etnografik Kruje，而非只搜克鲁亚或城堡，再跟随现场指示。"
+        ],
+        [
+          "城门是否直接通进老宅？",
+          "城门先进入城堡区域，之后还要走到独立的宅邸博物馆入口。"
+        ],
+        [
+          "想提前了解解说展示该看哪里？",
+          "先读现有民族志馆解读指南，再向馆方确认到访日可用的展示与解说方式。"
+        ]
+      ],
+      "tickets": [
+        [
+          "入馆问题到哪里询问？",
+          "进城堡后，到自己选定博物馆的售票处询问；城门与老巴扎是行程中的不同部分。"
+        ],
+        [
+          "时间有限先安排什么？",
+          "先核对最想看的馆的最晚入场，再安排市集停留。"
+        ],
+        [
+          "店铺营业时间能代表博物馆入场时间吗？",
+          "各店与各馆分别安排，应直接核对博物馆信息。"
+        ],
+        [
+          "博物馆地图点是否就是停车点？",
+          "地图点标示景点，停车或下车位置和剩余步行需另外确认。"
+        ],
+        [
+          "购票前应问清哪些通行问题？",
+          "说明自己的需求，先核对来路、台阶及打算参观的房间，再决定购票。"
+        ]
+      ]
+    }
+  },
+  "fr": {
+    "title": "Trouver la bonne entrée à Krujë",
+    "intro": "Krujë est la ville ; Kalaja e Krujës désigne le château. Le vieux bazar est la rue marchande pavée qui mène à sa porte voûtée. Après cette porte, rejoignez l’entrée propre au musée choisi. Le musée Skanderbeg et le musée ethnographique dans la maison Toptani sont deux étapes distinctes.",
+    "labels": [
+      "Accès par le vieux bazar",
+      "Porte et enceinte du château",
+      "Entrée du musée Skanderbeg",
+      "Musée ethnographique : maison Toptani"
+    ],
+    "arrivals": {
+      "bazaar": "Commencez rue Rruga Pazari Vjeter, côté centre-ville, et remontez le bazar jusqu’à la porte voûtée. Les devantures des boutiques précèdent les entrées des musées situés dans l’enceinte.",
+      "half": "Montez par le bazar, puis privilégiez le musée qui vous intéresse. Suivez les indications extérieures entre les deux bâtiments et réservez les boutiques pour un moment compatible avec votre retour.",
+      "skanderbeg": "Passez la porte voûtée après le bazar. Le centre muséal situe le musée Skanderbeg à gauche de l’entrée du château. Suivez son nom jusqu’à sa billetterie ; le musée ethnographique a une autre entrée.",
+      "ethnographic": "Après la porte du château, utilisez le repère du musée ethnographique et les indications de la maison Toptani. Suivez le chemin extérieur ouvert ; la visite de Skanderbeg n’est pas un préalable.",
+      "tickets": "La porte voûtée donne accès à l’enceinte. Choisissez votre musée avant de faire la queue et renseignez-vous à sa billetterie sur l’entrée et la dernière admission."
+    },
+    "faqs": {
+      "bazaar": [
+        [
+          "Le bazar et le château sont-ils le même lieu ?",
+          "Le bazar est la rue marchande d’accès. La porte voûtée marque l’entrée dans l’enceinte."
+        ],
+        [
+          "Quel nom chercher sur la carte ?",
+          "Choisissez Old Bazaar of Kruja ou Rruga Pazari Vjeter plutôt qu’un résultat couvrant toute la ville."
+        ],
+        [
+          "Peut-on garder les boutiques pour le retour ?",
+          "Adaptez les achats aux horaires de chaque boutique en donnant priorité à la dernière entrée du musée choisi."
+        ],
+        [
+          "Au bazar, suis-je déjà arrivé au musée ?",
+          "Continuez jusqu’à la porte du château, puis cherchez l’entrée du musée par son nom."
+        ],
+        [
+          "Que vérifier si les marches posent problème ?",
+          "Demandez au centre muséal les conditions de tout le trajet : arrivée, pavés, porte et parcours dans le musée."
+        ]
+      ],
+      "half": [
+        [
+          "Les musées imposent-ils un ordre de visite ?",
+          "Commencez par celui qui vous intéresse après vérification de sa dernière entrée. Les bâtiments sont reliés par les accès extérieurs."
+        ],
+        [
+          "Que confirmer avant de quitter Tirana ?",
+          "Vérifiez le terminal, l’arrivée à Krujë même et le dernier retour avec l’exploitant."
+        ],
+        [
+          "La ville suffit-elle comme destination de marche ?",
+          "Pour le dernier tronçon, sélectionnez le bazar, le château ou le musée précis."
+        ],
+        [
+          "Faut-il traverser le premier musée pour rejoindre le second ?",
+          "Suivez les indications du parcours extérieur ouvert dans l’enceinte vers son entrée distincte."
+        ],
+        [
+          "Peut-on prévoir tout le parcours sans marches ?",
+          "Le centre signale des marches au musée historique et un accès en fauteuil limité au musée ethnographique. Demandez les conditions de votre parcours complet."
+        ]
+      ],
+      "skanderbeg": [
+        [
+          "Où chercher après la porte du château ?",
+          "Le centre muséal situe Skanderbeg à gauche de cette entrée. Suivez les panneaux jusqu’au musée."
+        ],
+        [
+          "La statue équestre du centre-ville est-elle le musée ?",
+          "C’est une autre étape. Vérifiez le nom complet du musée Skanderbeg et sa situation dans le château."
+        ],
+        [
+          "Entre-t-on par le musée ethnographique ?",
+          "Chaque musée possède son entrée ; suivez les panneaux Skanderbeg dans l’enceinte."
+        ],
+        [
+          "Que vérifier pour un besoin d’accessibilité ?",
+          "Le centre signale des marches. Demandez les conditions entre votre dépose et les espaces souhaités."
+        ],
+        [
+          "Peut-on retourner ensuite au bazar ?",
+          "Reprenez l’accès public du château vers la rue marchande, selon les horaires propres aux boutiques."
+        ]
+      ],
+      "ethnographic": [
+        [
+          "Quel bâtiment repérer ?",
+          "Cherchez le musée ethnographique dans la maison Toptani, distinct du bâtiment moderne du musée Skanderbeg."
+        ],
+        [
+          "Faut-il entrer à Skanderbeg pour atteindre la maison ?",
+          "Rejoignez la maison par le parcours extérieur et vérifiez l’admission à la billetterie du musée ethnographique."
+        ],
+        [
+          "Quel repère utiliser pour la dernière partie ?",
+          "Choisissez Muzeu Etnografik Kruje plutôt que la ville ou le château seuls, puis suivez les indications."
+        ],
+        [
+          "La porte du château ouvre-t-elle directement dans la maison ?",
+          "Elle ouvre sur l’enceinte ; poursuivez jusqu’à l’entrée propre à la maison-musée."
+        ],
+        [
+          "Où préparer la découverte des dispositifs d’interprétation ?",
+          "Consultez le guide existant d’interprétation du musée, puis confirmez les dispositifs et formats disponibles à votre date."
+        ]
+      ],
+      "tickets": [
+        [
+          "Où demander les conditions d’entrée ?",
+          "Après la porte du château, adressez-vous à la billetterie du musée choisi. Bazar et porte extérieure sont d’autres étapes."
+        ],
+        [
+          "Que privilégier avec peu de temps ?",
+          "Vérifiez la dernière entrée du musée prioritaire avant de vous attarder au marché."
+        ],
+        [
+          "Les horaires des boutiques donnent-ils ceux des musées ?",
+          "Les commerces et les musées ont leurs propres horaires. Vérifiez directement auprès du musée."
+        ],
+        [
+          "Un repère de musée indique-t-il un parking ?",
+          "Il indique l’attraction. Confirmez séparément stationnement ou dépose et marche restante."
+        ],
+        [
+          "Que demander avant d’acheter avec un besoin d’accessibilité ?",
+          "Précisez vos besoins et vérifiez accès, marches et pièces souhaitées avant l’achat."
+        ]
+      ]
+    }
+  },
+  "it": {
+    "title": "Trovare l’ingresso giusto a Krujë",
+    "intro": "Krujë è la città; Kalaja e Krujës è il castello. Il Vecchio Bazar è la strada commerciale acciottolata che conduce alla porta ad arco. Oltrepassatela e cercate l’ingresso del museo scelto. Il Museo Skanderbeg e il Museo etnografico nella casa Toptani sono due luoghi distinti.",
+    "labels": [
+      "Accesso dal Vecchio Bazar",
+      "Porta e area del castello",
+      "Ingresso del Museo Skanderbeg",
+      "Museo etnografico: casa Toptani"
+    ],
+    "arrivals": {
+      "bazaar": "Partite da Rruga Pazari Vjeter, dal lato del centro, e salite fra le botteghe fino alla porta ad arco. Gli ingressi dei negozi precedono quelli dei musei nel castello.",
+      "half": "Usate il bazar per raggiungere il castello e scegliete il museo prioritario. Seguite le indicazioni esterne fra i due edifici e dedicatevi alle botteghe secondo il viaggio di ritorno.",
+      "skanderbeg": "Dopo il bazar superate la porta ad arco. Il centro museale colloca Skanderbeg a sinistra dell’ingresso del castello. Seguite il nome fino alla sua biglietteria; il Museo etnografico ha un altro ingresso.",
+      "ethnographic": "Dopo la porta usate il punto del Museo etnografico e le indicazioni della casa Toptani. Seguite il percorso esterno aperto, senza dover visitare prima Skanderbeg.",
+      "tickets": "La porta ad arco conduce nell’area del castello. Prima di mettervi in fila scegliete il museo e chiedete alla sua biglietteria condizioni e ultimo ingresso."
+    },
+    "faqs": {
+      "bazaar": [
+        [
+          "Il bazar è il castello?",
+          "È la strada commerciale di accesso; la porta ad arco segna l’ingresso nell’area fortificata."
+        ],
+        [
+          "Quale nome cercare sulla mappa?",
+          "Usate Old Bazaar of Kruja o Rruga Pazari Vjeter anziché una posizione generica della città."
+        ],
+        [
+          "Posso visitare le botteghe al ritorno?",
+          "Seguite gli orari dei singoli negozi, dando priorità all’ultimo ingresso del museo desiderato."
+        ],
+        [
+          "Arrivare al bazar significa essere al museo?",
+          "Proseguite alla porta del castello e poi all’ingresso del museo indicato per nome."
+        ],
+        [
+          "Cosa chiedere se i gradini sono un problema?",
+          "Al centro museale chiedete dell’intero tragitto: arrivo, acciottolato, porta e percorso interno."
+        ]
+      ],
+      "half": [
+        [
+          "C’è un ordine obbligato fra i musei?",
+          "Privilegiate quello che interessa di più, verificato l’ultimo ingresso. Gli edifici si collegano dai percorsi esterni."
+        ],
+        [
+          "Cosa verificare prima di lasciare Tirana?",
+          "Terminale di partenza, arrivo a Krujë città e ultima corsa di ritorno con il gestore."
+        ],
+        [
+          "Basta la città come destinazione a piedi?",
+          "Per l’ultimo tratto selezionate bazar, castello o il museo specifico."
+        ],
+        [
+          "Si attraversa il primo museo per raggiungere il secondo?",
+          "Seguite il percorso esterno aperto nel castello fino all’ingresso dell’altro museo."
+        ],
+        [
+          "Posso considerare tutto il tragitto privo di gradini?",
+          "Il centro segnala scale al Museo storico e accesso limitato in carrozzina all’Etnografico. Chiedete del percorso completo."
+        ]
+      ],
+      "skanderbeg": [
+        [
+          "Dove cercare dopo la porta?",
+          "Il centro museale colloca Skanderbeg a sinistra dell’ingresso del castello. Seguite i cartelli del museo."
+        ],
+        [
+          "Il monumento equestre in centro è il museo?",
+          "È un’altra tappa. Controllate il nome completo del Museo Skanderbeg e la posizione nel castello."
+        ],
+        [
+          "Si entra dal Museo etnografico?",
+          "I musei hanno ingressi propri; seguite i cartelli Skanderbeg dentro il castello."
+        ],
+        [
+          "Cosa verificare per esigenze di mobilità?",
+          "Il centro segnala scale. Chiedete dell’accesso dal punto di discesa alle esposizioni desiderate."
+        ],
+        [
+          "Posso tornare poi al bazar?",
+          "Ripercorrete l’accesso pubblico al castello verso la via commerciale, tenendo conto degli orari delle botteghe."
+        ]
+      ],
+      "ethnographic": [
+        [
+          "Quale edificio cercare?",
+          "Il Museo etnografico è nella casa Toptani, distinta dall’edificio moderno del Museo Skanderbeg."
+        ],
+        [
+          "Devo entrare a Skanderbeg per raggiungere la casa?",
+          "Raggiungete la casa dal percorso esterno e verificate l’ammissione alla biglietteria del Museo etnografico."
+        ],
+        [
+          "Quale punto usare nell’ultimo tratto?",
+          "Scegliete Muzeu Etnografik Kruje anziché soltanto città o castello, poi seguite i cartelli."
+        ],
+        [
+          "La porta del castello entra direttamente nella casa?",
+          "Conduce nell’area fortificata; proseguite fino all’ingresso della casa-museo."
+        ],
+        [
+          "Dove prepararmi ai dispositivi di interpretazione?",
+          "Leggete la guida già presente sull’interpretazione del museo e confermate con il personale dispositivi e formati disponibili quel giorno."
+        ]
+      ],
+      "tickets": [
+        [
+          "Dove chiedere le condizioni di ingresso?",
+          "Dopo la porta rivolgetevi alla biglietteria del museo scelto. Bazar e accesso esterno sono tappe diverse."
+        ],
+        [
+          "Cosa privilegiare con poco tempo?",
+          "Verificate l’ultimo ingresso del museo preferito prima di fermarvi al mercato."
+        ],
+        [
+          "Gli orari delle botteghe valgono anche per i musei?",
+          "Negozi e musei hanno condizioni proprie. Verificate direttamente con il museo."
+        ],
+        [
+          "Il punto del museo sulla mappa indica un parcheggio?",
+          "Indica l’attrazione. Confermate separatamente sosta o discesa e tratto a piedi."
+        ],
+        [
+          "Cosa chiedere prima dell’acquisto per esigenze di accesso?",
+          "Precisate le necessità e verificate accesso, scale e ambienti desiderati prima di comprare."
+        ]
+      ]
+    }
+  },
+  "de": {
+    "title": "Den richtigen Eingang in Krujë finden",
+    "intro": "Krujë ist die Stadt, Kalaja e Krujës die Burg. Der Alte Basar ist die gepflasterte Marktgasse zum gewölbten Burgtor. Dahinter folgen Sie dem eigenen Eingang des gewählten Museums. Skanderbeg-Museum und Ethnografisches Museum im Toptani-Haus sind zwei getrennte Ziele.",
+    "labels": [
+      "Zugang über den Alten Basar",
+      "Burgtor und Gelände",
+      "Eingang Skanderbeg-Museum",
+      "Ethnografisches Museum: Toptani-Haus"
+    ],
+    "arrivals": {
+      "bazaar": "Beginnen Sie auf der Stadtseite der Rruga Pazari Vjeter und gehen Sie durch die Marktgasse bergauf zum Torbogen. Die Ladentüren liegen vor den Museumseingängen im Burggelände.",
+      "half": "Gehen Sie über den Basar zur Burg und wählen Sie Ihr bevorzugtes Museum. Folgen Sie den Außenschildern zwischen den Häusern und planen Sie die Läden passend zur Rückfahrt.",
+      "skanderbeg": "Gehen Sie hinter dem Basar durch das Burgtor. Das Museumszentrum beschreibt das Skanderbeg-Museum links vom Burgeingang. Folgen Sie seinem Namen zur eigenen Kasse; das Ethnografische Museum hat einen anderen Eingang.",
+      "ethnographic": "Nutzen Sie hinter dem Burgtor den eigenen Kartenpunkt des Ethnografischen Museums und die Hinweise zum Toptani-Haus. Folgen Sie dem geöffneten Außenweg; ein Besuch bei Skanderbeg ist dafür keine Voraussetzung.",
+      "tickets": "Der Torbogen führt ins Burggelände. Wählen Sie vor dem Anstellen Ihr Museum und fragen Sie an dessen Kasse nach Eintritt und letztem Einlass."
+    },
+    "faqs": {
+      "bazaar": [
+        [
+          "Sind Basar und Burg derselbe Ort?",
+          "Der Basar ist die Marktgasse zur Burg. Das gewölbte Tor markiert den Zugang zum Burggelände."
+        ],
+        [
+          "Welchen Namen suche ich auf der Karte?",
+          "Wählen Sie Old Bazaar of Kruja oder Rruga Pazari Vjeter statt eines allgemeinen Stadtpunkts."
+        ],
+        [
+          "Kann ich die Läden auf dem Rückweg besuchen?",
+          "Richten Sie sich nach deren einzelnen Öffnungszeiten und geben Sie dem letzten Museumseinlass Vorrang."
+        ],
+        [
+          "Bin ich am Basar schon beim Museum?",
+          "Gehen Sie weiter zum Burgtor und anschließend zum ausgeschilderten Eingang des gewählten Museums."
+        ],
+        [
+          "Was frage ich bei Schwierigkeiten mit Stufen?",
+          "Fragen Sie das Museumszentrum nach der gesamten Strecke vom Ankunftspunkt über Pflaster und Tor bis zum Museum."
+        ]
+      ],
+      "half": [
+        [
+          "Ist die Reihenfolge der Museen festgelegt?",
+          "Besuchen Sie nach Prüfung des letzten Einlasses zuerst Ihr bevorzugtes Museum. Die Häuser sind über Außenwege verbunden."
+        ],
+        [
+          "Was bestätige ich vor der Abfahrt in Tirana?",
+          "Abfahrtsterminal, Ankunft in Krujë selbst und letzte Rückfahrt beim Betreiber."
+        ],
+        [
+          "Reicht die Stadt als Ziel für den Fußweg?",
+          "Wählen Sie für den letzten Abschnitt Basar, Burg oder das konkrete Museum."
+        ],
+        [
+          "Geht der Weg durch das erste Museum?",
+          "Folgen Sie dem geöffneten Außenweg im Burggelände zum eigenen Eingang des anderen Hauses."
+        ],
+        [
+          "Kann ich die ganze Route als stufenlos planen?",
+          "Das Zentrum meldet Treppen am Historischen Museum und eingeschränkten Rollstuhlzugang am Ethnografischen Museum. Fragen Sie nach Ihrer gesamten Strecke."
+        ]
+      ],
+      "skanderbeg": [
+        [
+          "Wo suche ich hinter dem Tor?",
+          "Das Museumszentrum beschreibt Skanderbeg links vom Burgeingang. Folgen Sie den Museumsschildern."
+        ],
+        [
+          "Ist das Reiterdenkmal im Zentrum das Museum?",
+          "Es ist ein anderes Ziel. Prüfen Sie den vollständigen Museumsnamen und die Lage innerhalb der Burg."
+        ],
+        [
+          "Gehe ich durch das Ethnografische Museum hinein?",
+          "Beide Häuser haben eigene Eingänge. Folgen Sie im Burggelände den Skanderbeg-Schildern."
+        ],
+        [
+          "Was kläre ich bei eingeschränkter Mobilität?",
+          "Das Zentrum nennt Treppen. Fragen Sie nach dem Zugang vom Ausstiegspunkt zu den gewünschten Ausstellungen."
+        ],
+        [
+          "Kann ich anschließend zum Basar zurückgehen?",
+          "Nehmen Sie den öffentlichen Burgzugang zurück zur Marktgasse und beachten Sie die einzelnen Ladenzeiten."
+        ]
+      ],
+      "ethnographic": [
+        [
+          "Welches Gebäude suche ich?",
+          "Das Ethnografische Museum liegt im Toptani-Haus, getrennt vom modernen Skanderbeg-Museum."
+        ],
+        [
+          "Muss ich bei Skanderbeg eintreten, um das Haus zu erreichen?",
+          "Erreichen Sie das Haus über den Außenweg und fragen Sie an der Kasse des Ethnografischen Museums nach Eintritt."
+        ],
+        [
+          "Welchen Kartenpunkt nutze ich zuletzt?",
+          "Wählen Sie Muzeu Etnografik Kruje statt nur Stadt oder Burg und folgen Sie den aktuellen Schildern."
+        ],
+        [
+          "Führt das Burgtor direkt ins Haus?",
+          "Es führt zunächst ins Burggelände. Gehen Sie weiter zum eigenen Eingang des Hausmuseums."
+        ],
+        [
+          "Wo informiere ich mich über die Vermittlungsangebote?",
+          "Lesen Sie den vorhandenen Interpretationsführer und fragen Sie nach den am Besuchstag verfügbaren Angeboten und Formaten."
+        ]
+      ],
+      "tickets": [
+        [
+          "Wo frage ich nach dem Museumseintritt?",
+          "Hinter dem Burgtor an der Kasse des gewählten Museums. Basar und Außentor sind andere Teile des Besuchs."
+        ],
+        [
+          "Was hat bei wenig Zeit Vorrang?",
+          "Prüfen Sie den letzten Einlass Ihres bevorzugten Museums, bevor Sie länger auf dem Markt bleiben."
+        ],
+        [
+          "Gelten Ladenöffnungszeiten auch für Museen?",
+          "Läden und Museen haben eigene Regelungen. Fragen Sie das Museum direkt."
+        ],
+        [
+          "Ist ein Museumspunkt zugleich ein Parkplatz?",
+          "Er bezeichnet die Sehenswürdigkeit. Klären Sie Parken oder Ausstieg und den verbleibenden Fußweg gesondert."
+        ],
+        [
+          "Was kläre ich bei Zugangsbedarf vor dem Kauf?",
+          "Beschreiben Sie Ihren Bedarf und fragen Sie nach Weg, Stufen und gewünschten Räumen vor dem Eintrittskauf."
+        ]
+      ]
+    }
+  },
+  "nl": {
+    "title": "De juiste ingang in Krujë vinden",
+    "intro": "Krujë is de stad; Kalaja e Krujës is het kasteel. De Oude Bazaar is de geplaveide marktstraat naar de boogpoort. Zoek achter die poort de eigen ingang van het gekozen museum. Het Skanderbegmuseum en het Etnografisch Museum in het Toptani-huis zijn twee afzonderlijke stops.",
+    "labels": [
+      "Toegang via de Oude Bazaar",
+      "Kasteelpoort en terrein",
+      "Ingang Skanderbegmuseum",
+      "Etnografisch Museum: Toptani-huis"
+    ],
+    "arrivals": {
+      "bazaar": "Begin aan de centrumkant van Rruga Pazari Vjeter en loop door de marktstraat omhoog naar de boogpoort. De winkelingangen komen vóór de musea binnen het kasteel.",
+      "half": "Gebruik de bazaar als aanloop en kies uw favoriete museum. Volg de buitenborden tussen de gebouwen en plan de winkels passend bij uw terugreis.",
+      "skanderbeg": "Ga na de bazaar door de kasteelpoort. Het museumcentrum beschrijft Skanderbeg links van de kasteelingang. Volg de naam naar de eigen kassa; het Etnografisch Museum heeft een andere ingang.",
+      "ethnographic": "Gebruik achter de poort het eigen kaartpunt van het Etnografisch Museum en de aanwijzingen voor het Toptani-huis. Volg de geopende buitenroute; een bezoek aan Skanderbeg is geen voorwaarde.",
+      "tickets": "De boogpoort geeft toegang tot het kasteelterrein. Kies uw museum voordat u aansluit en vraag bij de eigen kassa naar toegang en laatste entree."
+    },
+    "faqs": {
+      "bazaar": [
+        [
+          "Zijn bazaar en kasteel dezelfde plek?",
+          "De bazaar is de marktstraat op weg naar het kasteel. De boogpoort markeert de toegang tot het terrein."
+        ],
+        [
+          "Welke naam zoek ik op de kaart?",
+          "Kies Old Bazaar of Kruja of Rruga Pazari Vjeter in plaats van een algemeen stadspunt."
+        ],
+        [
+          "Kan ik de winkels op de terugweg bezoeken?",
+          "Houd rekening met elke winkel apart en geef de laatste museumtoegang voorrang."
+        ],
+        [
+          "Ben ik bij de bazaar al bij het museum?",
+          "Loop door naar de kasteelpoort en volg daarna de naam naar de eigen museumingang."
+        ],
+        [
+          "Wat vraag ik als treden een probleem zijn?",
+          "Vraag het museumcentrum naar de hele route vanaf aankomst, over bestrating en poort tot in het museum."
+        ]
+      ],
+      "half": [
+        [
+          "Is er een verplichte volgorde voor de musea?",
+          "Begin na controle van de laatste toegang met uw favoriete museum. Buitenroutes verbinden de afzonderlijke gebouwen."
+        ],
+        [
+          "Wat bevestig ik voor vertrek uit Tirana?",
+          "De vertrekterminal, aankomst in Krujë zelf en de laatste terugrit bij de vervoerder."
+        ],
+        [
+          "Is de stad voldoende als wandelbestemming?",
+          "Kies voor het laatste stuk de bazaar, het kasteel of het specifieke museum."
+        ],
+        [
+          "Loopt de verbinding door het eerste museum?",
+          "Volg de geopende buitenroute in het kasteel naar de eigen ingang van het andere museum."
+        ],
+        [
+          "Kan ik de hele route als drempelvrij plannen?",
+          "Het centrum noemt trappen bij het Historisch Museum en beperkte rolstoeltoegang bij het Etnografisch Museum. Vraag naar uw hele route."
+        ]
+      ],
+      "skanderbeg": [
+        [
+          "Waar zoek ik na de poort?",
+          "Het museumcentrum beschrijft Skanderbeg links van de kasteelingang. Volg de museumborden."
+        ],
+        [
+          "Is het ruiterstandbeeld in het centrum het museum?",
+          "Dat is een andere stop. Controleer de volledige museumnaam en de ligging in het kasteel."
+        ],
+        [
+          "Ga ik via het Etnografisch Museum naar binnen?",
+          "De musea hebben eigen ingangen. Volg binnen het kasteel de borden naar Skanderbeg."
+        ],
+        [
+          "Wat controleer ik bij mobiliteitsbehoeften?",
+          "Het centrum noemt trappen. Vraag naar de route vanaf uw uitstappunt naar de gewenste presentaties."
+        ],
+        [
+          "Kan ik daarna terug naar de bazaar?",
+          "Volg de openbare kasteelaanloop terug naar de marktstraat en let op de afzonderlijke winkeltijden."
+        ]
+      ],
+      "ethnographic": [
+        [
+          "Welk gebouw zoek ik?",
+          "Het Etnografisch Museum zit in het Toptani-huis, los van het moderne Skanderbegmuseum."
+        ],
+        [
+          "Moet ik Skanderbeg in om het huis te bereiken?",
+          "Gebruik de buitenroute en vraag bij de eigen kassa van het Etnografisch Museum naar toegang."
+        ],
+        [
+          "Welk kaartpunt helpt bij het laatste stuk?",
+          "Kies Muzeu Etnografik Kruje in plaats van alleen stad of kasteel en volg de actuele borden."
+        ],
+        [
+          "Kom ik door de kasteelpoort direct in het huis?",
+          "De poort komt uit op het kasteelterrein. Loop door naar de eigen ingang van het huismuseum."
+        ],
+        [
+          "Waar lees ik over de uitleg bij de collectie?",
+          "Gebruik de bestaande interpretatiegids en vraag daarna welke presentaties en vormen op uw bezoekdag beschikbaar zijn."
+        ]
+      ],
+      "tickets": [
+        [
+          "Waar vraag ik naar museumtoegang?",
+          "Na de kasteelpoort bij de kassa van het gekozen museum. Markt en buitenpoort zijn andere delen van het bezoek."
+        ],
+        [
+          "Wat krijgt voorrang bij weinig tijd?",
+          "Controleer de laatste toegang van uw favoriete museum voordat u lang op de markt blijft."
+        ],
+        [
+          "Bepalen winkeltijden ook de museumtoegang?",
+          "Winkels en musea hebben hun eigen regelingen. Vraag het museum rechtstreeks."
+        ],
+        [
+          "Is een museumkaartpunt ook een parkeerplaats?",
+          "Het wijst de attractie aan. Controleer parkeren of uitstappen en de resterende wandeling apart."
+        ],
+        [
+          "Wat vraag ik voor aankoop bij toegangsbehoeften?",
+          "Leg uw behoeften uit en vraag naar de aanloop, treden en gewenste kamers voordat u betaalt."
+        ]
+      ]
+    }
+  },
+  "sq": {
+    "title": "Gjeni hyrjen e duhur në Krujë",
+    "intro": "Kruja është qyteti; Kalaja e Krujës është fortesa. Pazari i Vjetër është rruga tregtare me kalldrëm që të çon te porta me hark. Pas saj, gjeni hyrjen e veçantë të muzeut të zgjedhur. Muzeu i Skënderbeut dhe Muzeu Etnografik në shtëpinë e Toptanëve janë dy ndalesa të ndryshme.",
+    "labels": [
+      "Hyrja nga Pazari i Vjetër",
+      "Porta dhe hapësirat e kalasë",
+      "Hyrja e Muzeut të Skënderbeut",
+      "Muzeu Etnografik: shtëpia e Toptanëve"
+    ],
+    "arrivals": {
+      "bazaar": "Nisuni nga ana e qendrës në Rruga Pazari Vjeter dhe ngjituni përmes pazarit deri te porta me hark. Dyert e dyqaneve janë përpara hyrjeve të muzeve brenda kalasë.",
+      "half": "Përdorni pazarin si rrugë për në kala dhe zgjidhni muzeun që ju intereson më shumë. Ndiqni tabelat e jashtme midis dy ndërtesave dhe përshtatni ndalesat në dyqane me kthimin tuaj.",
+      "skanderbeg": "Pas pazarit kaloni portën e kalasë. Qendra muzeore e vendos Muzeun e Skënderbeut në të majtë të hyrjes së kalasë. Ndiqni emrin deri te sporteli i tij; Muzeu Etnografik ka hyrje tjetër.",
+      "ethnographic": "Pas portës përdorni pikën e posaçme të Muzeut Etnografik dhe tabelat për shtëpinë e Toptanëve. Ndiqni rrugën e jashtme të hapur; vizita në muzeun e Skënderbeut nuk është kusht.",
+      "tickets": "Porta me hark të fut në hapësirat e kalasë. Zgjidhni muzeun para se të prisni në radhë dhe pyesni në sportelin e tij për hyrjen dhe orarin e fundit të pranimit."
+    },
+    "faqs": {
+      "bazaar": [
+        [
+          "A janë pazari dhe kalaja i njëjti vend?",
+          "Pazari është rruga tregtare drejt kalasë. Porta me hark shënon hyrjen në hapësirat e saj."
+        ],
+        [
+          "Cilin emër të kërkoj në hartë?",
+          "Zgjidhni Old Bazaar of Kruja ose Rruga Pazari Vjeter, në vend të një pike të përgjithshme të qytetit."
+        ],
+        [
+          "A mund t’i vizitoj dyqanet gjatë kthimit?",
+          "Përshtatuni me orarin e secilit dyqan dhe jepini përparësi hyrjes së fundit të muzeut që dëshironi."
+        ],
+        [
+          "A kam mbërritur në muze kur jam në pazar?",
+          "Vazhdoni te porta e kalasë, pastaj ndiqni emrin e muzeut deri te hyrja e tij."
+        ],
+        [
+          "Çfarë të pyes nëse shkallët janë pengesë?",
+          "Pyesni qendrën muzeore për gjithë rrugën nga mbërritja, përmes kalldrëmit dhe portës, deri brenda muzeut."
+        ]
+      ],
+      "half": [
+        [
+          "A kanë muzetë një rend të detyrueshëm vizite?",
+          "Kontrolloni hyrjen e fundit dhe niseni nga muzeu që ju intereson më shumë. Ndërtesat lidhen me rrugët e jashtme."
+        ],
+        [
+          "Çfarë të konfirmoj para nisjes nga Tirana?",
+          "Terminalin, mbërritjen në vetë Krujë dhe kthimin e fundit me operatorin."
+        ],
+        [
+          "A mjafton emri i qytetit si destinacion në këmbë?",
+          "Për pjesën e fundit zgjidhni pazarin, kalanë ose muzeun e posaçëm."
+        ],
+        [
+          "A kalon lidhja përmes muzeut të parë?",
+          "Ndiqni rrugën e jashtme të hapur brenda kalasë drejt hyrjes së veçantë të muzeut tjetër."
+        ],
+        [
+          "A mund ta planifikoj gjithë rrugën pa shkallë?",
+          "Qendra njofton shkallë te Muzeu Historik dhe qasje të kufizuar me karrige me rrota te Etnografiku. Pyesni paraprakisht për gjithë rrugën."
+        ]
+      ],
+      "skanderbeg": [
+        [
+          "Ku të kërkoj pas portës?",
+          "Qendra muzeore e vendos muzeun e Skënderbeut në të majtë të hyrjes së kalasë. Ndiqni tabelat e muzeut."
+        ],
+        [
+          "A është monumenti mbi kalë në qendër vetë muzeu?",
+          "Ai është ndalesë tjetër. Kontrolloni emrin e plotë të muzeut dhe vendndodhjen brenda kalasë."
+        ],
+        [
+          "A hyhet përmes Muzeut Etnografik?",
+          "Muzetë kanë hyrje të veçanta. Ndiqni tabelat e Skënderbeut brenda kalasë."
+        ],
+        [
+          "Çfarë të kontrolloj për nevojat e lëvizjes?",
+          "Qendra përmend shkallë. Pyesni për rrugën nga pika e zbritjes deri te ekspozimet e dëshiruara."
+        ],
+        [
+          "A mund të kthehem më pas në pazar?",
+          "Ndiqni hyrjen publike të kalasë drejt rrugës tregtare dhe mbani parasysh orarin e secilit dyqan."
+        ]
+      ],
+      "ethnographic": [
+        [
+          "Cilën ndërtesë duhet të kërkoj?",
+          "Muzeun Etnografik në shtëpinë e Toptanëve, të veçantë nga ndërtesa moderne e Muzeut të Skënderbeut."
+        ],
+        [
+          "A duhet të hyj te Skënderbeu për të arritur në shtëpi?",
+          "Përdorni rrugën e jashtme dhe pyesni për hyrjen në sportelin e vetë Muzeut Etnografik."
+        ],
+        [
+          "Cila pikë harte ndihmon për pjesën e fundit?",
+          "Zgjidhni Muzeu Etnografik Kruje në vend të vetëm qytetit ose kalasë dhe ndiqni tabelat aktuale."
+        ],
+        [
+          "A të fut porta e kalasë drejtpërdrejt në shtëpi?",
+          "Ajo të fut fillimisht në hapësirat e kalasë. Vazhdoni te hyrja e veçantë e shtëpisë-muze."
+        ],
+        [
+          "Ku të lexoj për mënyrat e shpjegimit të koleksionit?",
+          "Përdorni udhëzuesin ekzistues të interpretimit dhe pyesni muzeun cilat shfaqje e formate janë të disponueshme në datën tuaj."
+        ]
+      ],
+      "tickets": [
+        [
+          "Ku të pyes për hyrjen në muze?",
+          "Pas portës së kalasë, në sportelin e muzeut të zgjedhur. Pazari dhe porta e jashtme janë pjesë të tjera të vizitës."
+        ],
+        [
+          "Çfarë të vendos së pari kur koha është e shkurtër?",
+          "Kontrolloni hyrjen e fundit të muzeut të parapëlqyer para se të ndaloni gjatë në pazar."
+        ],
+        [
+          "A vlejnë oraret e dyqaneve edhe për muzetë?",
+          "Dyqanet dhe muzetë kanë rregulla të veçanta. Kontrolloni drejtpërdrejt me muzeun."
+        ],
+        [
+          "A tregon pika e muzeut një vend parkimi?",
+          "Ajo tregon objektin. Konfirmoni veçmas parkimin ose zbritjen dhe pjesën e mbetur në këmbë."
+        ],
+        [
+          "Çfarë të pyes para blerjes për nevojat e qasjes?",
+          "Shpjegoni nevojat dhe pyesni për rrugën, shkallët dhe dhomat e synuara para blerjes së hyrjes."
+        ]
+      ]
+    }
+  }
+}

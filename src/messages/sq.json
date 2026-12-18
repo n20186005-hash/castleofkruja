@@ -149,6 +149,14 @@
       {
         "question": "A është i aksesueshëm vendi për përdoruesit e karrigeve me rrota?",
         "answer": "Për shkak të natyrës historike të vendit dhe rrugëve me kalldrëm, aksesueshmëria mund të jetë sfiduese për përdoruesit e karrigeve me rrota."
+      },
+      {
+        "question": "A është Kruja emri i kalasë apo i qytetit?",
+        "answer": "Kruja është qyteti; Kalaja e Krujës është fortesa brenda tij. Për mbërritjen përfundimtare zgjidhni kalanë ose muzeun e posaçëm."
+      },
+      {
+        "question": "A mund të hyj në muze drejtpërdrejt nga pazari?",
+        "answer": "Shkoni fillimisht te porta me hark, pastaj ndiqni tabelat për hyrjen e veçantë të muzeut të zgjedhur."
       }
     ]
   },
@@ -231,42 +239,43 @@
   "transport": {
     "title": "Si të Vini Këtu",
     "fromCenter": "Nga Qendra e Tiranës",
-    "fromCenterDesc": "Rreth 45 minuta me makinë ose furgon nga Tirana. Merrni autostradën SH1 në veri, pastaj kthehuni në SH38 drejtpërdrejt për në Krujë.",
+    "fromCenterDesc": "Qendra muzeore i drejton udhëtarët te terminali Sheshi Shqiponja në Tiranë. Konfirmoni stacionin, destinacionin Krujë dhe kthimin e fundit.",
     "fromStation": "Nga Qendra e Krujës",
-    "fromStationDesc": "Një ecje 10-15 minuta në kodër përmes Pazarit të Vjetër historik përgjatë rrugës pedonale me kalldrëm deri te hyrja e kalasë.",
+    "fromStationDesc": "Nga qendra e Krujës ngjituni përmes pazarit te porta me hark, pastaj ndiqni tabelat e muzeut të zgjedhur.",
     "fromAirport": "Nga Aeroporti Ndërkombëtar i Tiranës",
-    "fromAirportDesc": "Rreth 30-40 minuta me taksi ose makinë me qira. Merrni SH52 për në SH1, pastaj kthehuni në SH38.",
+    "fromAirportDesc": "Kontrolloni lidhjet aktuale të aeroportit me terminalin rajonal të jugut dhe veriut, pastaj konfirmoni vazhdimin për Krujë.",
     "publicTransport": "Transporti Publik",
-    "publicTransportDesc": "Furgonët udhëtojnë shpesh çdo ditë midis Tiranës (nga Terminali i Veriut) dhe Krujës. Udhëtimi zgjat rreth 1 orë.",
+    "publicTransportDesc": "Para nisjes nga Tirana konfirmoni vendin e nisjes, kthimin dhe mbërritjen në vetë Krujë ose lidhjet e nevojshme.",
     "walking": "Në Këmbë",
-    "walkingDesc": "Sapo të jeni në qendër të qytetit të Krujës, ndiqni tabelat për 'Kalaja' dhe ecni përmes pazarit. Është një distancë shumë e shkurtër.",
+    "walkingDesc": "Ndiqni pazarin deri te porta me hark dhe më pas tabelat e muzeut. Merrni parasysh kalldrëmin dhe pyesni paraprakisht për qasjen.",
     "driving": "Me Makinë",
-    "drivingDesc": "Ndiqni tabelat për në Krujë; ka disa parkingje me pagesë të disponueshme pranë hyrjes së kalasë dhe në qendër të qytetit.",
+    "drivingDesc": "Ndiqni tabelat e parkimit dhe caktoni një pikë të përshtatshme zbritjeje kur nevojitet. Kontrolloni ecjen e mbetur deri te porta dhe muzeu.",
     "airport": {
-      "title": "Nga Aeroporti Ndërkombëtar i Tiranës (TIA) te Kalaja",
-      "intro": "Aeroporti Ndërkombëtar i Tiranës Nënë Tereza (TIA) ndodhet rreth 18 km në jug të Krujës. Nuk ka autobus të drejtpërdrejtë, prandaj shumica e vizitorëve zgjedhin një linjë furgoni lidhës ose taksi / makinë me qira.",
+      "title": "Mbërritja në aeroport dhe vazhdimi",
+      "intro": "Kontrolloni veçmas lidhjen me terminalin rajonal dhe autobusin për Krujë para se të zgjidhni lidhjen.",
       "transit": {
-        "title": "Me Transport Publik (opsioni ekonomik, ~2–2.5 orë)",
-        "duration": "Koha totale e udhëtimit: rreth 2–2.5 orë",
-        "cost": "Kosto e vlerësuar: ~600–900 ALL (≈ €6–9) për person",
+        "title": "Lidhja e aeroportit dhe autobusi për Krujë",
+        "duration": "Konfirmoni të dy nisjet",
+        "cost": "Kontrolloni tarifën e secilit operator",
         "steps": [
-          "Hapi 1 — Shuttle i aeroportit: Merrni autobusin shuttle Rinas Express nga terminali i arritjeve në qendër të Tiranës (Sheshi Skënderbej / terminali Non-Stop). Nisjet janë rreth çdo 30–60 min; udhëtimi zgjat rreth 40 minuta dhe kushton ~300–400 ALL.",
-          "Hapi 2 — Arritja në Terminalin e Veriut: Nga qendra, merrni një taksi të shkurtër ose autobus qytetari për në Terminalin e Autobusëve të Veriut të Tiranës. Llogaritni rreth 10–15 minuta.",
-          "Hapi 3 — Furgon për në Krujë: Në Terminalin e Veriut, hipni në një furgon (minibus i përbashkët) për në Krujë. Udhëtimi zgjat rreth 1 orë dhe kushton ~200–250 ALL.",
-          "Hapi 4 — Ecni në kala: Në qendër të qytetit të Krujës, ndiqni tabelat për 'Kalaja' dhe ecni përmes Pazarit të Vjetër për rreth 10–15 minuta deri te hyrja e kalasë."
+          "Kontrolloni në faqen e aeroportit shërbimin për terminalin e jugut dhe veriut në ditën e mbërritjes.",
+          "Në terminalin rajonal konfirmoni stacionin, destinacionin Krujë dhe kthimin e fundit.",
+          "Në Krujë ecni përmes pazarit deri te porta me hark.",
+          "Pas portës gjeni hyrjen e muzeut të zgjedhur."
         ]
       },
       "drive": {
-        "title": "Me Taksi ose Makinë me Qira (~35–45 min)",
-        "duration": "Koha totale e udhëtimit: rreth 35–45 minuta",
-        "cost": "Tarifa e taksisë: rreth €25–30 (≈ 2,500–3,000 ALL); makina me qira me koston tuaj",
+        "title": "Taksi ose makinë me qira",
+        "duration": "Llogaritni trafikun dhe ecjen përfundimtare",
+        "cost": "Caktoni paraprakisht tarifën ose kushtet e qirasë",
         "steps": [
-          "Largohuni nga aeroporti dhe merrni rrugën SH52 drejt autostradës SH1 (Tirana–Durrës).",
-          "Ndiqni SH1 në veri duke kaluar Vorën, pastaj merrni daljen SH38 të shënuar për Krujën.",
-          "Vazhdoni në SH38 lart në mal në Krujë; ndiqni tabelat për 'Kalaja' drejt zonave të parkimit të kalasë."
+          "Tregojini shoferit hyrjen e kalasë ose ndalesën në qytet që dëshironi.",
+          "Ndiqni parkimin e shënuar dhe caktoni një zbritje të përshtatshme nëse duhet.",
+          "Kontrolloni ecjen e mbetur deri te porta dhe muzeu."
         ],
-        "note": "Shënim rrugor: SH38 është një rrugë malore me kthesa të mprehta dhe trafik kamionësh — drejtoni me kujdes, veçanërisht në mot me shi. Parkim me pagesë është i disponueshëm pranë hyrjes së kalasë dhe në qendër të qytetit."
-      }
+        "note": "Konfirmoni nevojat e qasjes para udhëtimit."
+      },
+      "sourceLabel": "Aeroporti i Tiranës: informacioni aktual i autobusëve"
     }
   },
   "gallery": {

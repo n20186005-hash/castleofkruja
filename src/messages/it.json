@@ -169,6 +169,14 @@
       {
         "question": "Il sito è accessibile ai disabili in sedia a rotelle?",
         "answer": "A causa della natura storica del sito e dei sentieri di ciottoli, l'accessibilità può essere difficile per gli utenti in sedia a rotelle."
+      },
+      {
+        "question": "Krujë è il castello o la città?",
+        "answer": "Krujë è la città; Kalaja e Krujës è il castello. Per l’ultimo tratto selezionate castello o museo specifico."
+      },
+      {
+        "question": "Dal bazar si entra direttamente nei musei?",
+        "answer": "Raggiungete prima la porta ad arco, poi gli ingressi separati seguendo i cartelli del museo scelto."
       }
     ]
   },
@@ -251,42 +259,43 @@
   "transport": {
     "title": "Come arrivare",
     "fromCenter": "Dal centro di Tirana",
-    "fromCenterDesc": "Circa 45 minuti in auto o in minibus (furgon) da Tirana. Prendi la SH1 a nord, poi la SH38 direttamente a Krujë.",
+    "fromCenterDesc": "Il centro museale indica il terminal Sheshi Shqiponja di Tirana. Verificate fermata, destinazione Krujë e ultimo ritorno.",
     "fromStation": "Dal centro di Krujë",
-    "fromStationDesc": "Una camminata di 10–15 minuti in salita attraverso il Vecchio Bazar storico lungo il viale lastricato fino all'ingresso del castello.",
+    "fromStationDesc": "Dal centro di Krujë salite per il bazar alla porta ad arco, poi seguite i cartelli del museo scelto.",
     "fromAirport": "Dall'aeroporto internazionale di Tirana",
-    "fromAirportDesc": "Circa 30–40 minuti in taxi o auto a noleggio. Prendi la SH52 verso la SH1, poi la SH38.",
+    "fromAirportDesc": "Controllate i collegamenti attuali dell’aeroporto con il terminal regionale sud e nord e confermate la coincidenza per Krujë.",
     "publicTransport": "Trasporto pubblico",
-    "publicTransportDesc": "I minibus circolano frequentemente ogni giorno tra Tirana (terminal nord) e Krujë. Il viaggio dura circa 1 ora.",
+    "publicTransportDesc": "Prima di partire da Tirana confermate partenza, ritorno e arrivo a Krujë città o necessità di una coincidenza.",
     "walking": "A piedi",
-    "walkingDesc": "Nel centro di Krujë segui le indicazioni ‘Kalaja' e attraversa il bazar. La distanza è molto breve.",
+    "walkingDesc": "Seguite il bazar fino alla porta ad arco e poi i cartelli del museo. Considerate l’acciottolato e chiedete dell’accessibilità.",
     "driving": "In auto",
-    "drivingDesc": "Segui le indicazioni per Krujë; diversi parcheggi a pagamento sono disponibili vicino all'ingresso del castello e nel centro cittadino.",
+    "drivingDesc": "Seguite i parcheggi segnalati e concordate una discesa adatta se necessaria. Verificate il restante cammino fino a porta e museo.",
     "airport": {
-      "title": "Dall'aeroporto internazionale di Tirana (TIA) al castello",
-      "intro": "L'aeroporto internazionale di Tirana Nënë Tereza (TIA) si trova a circa 18 km a sud di Krujë. Non c'è un bus pubblico diretto, la maggior parte dei visitatori sceglie un collegamento in minibus o un taxi / auto a noleggio.",
+      "title": "Arrivo in aeroporto e prosecuzione",
+      "intro": "Controllate separatamente la navetta per il terminal regionale e il bus per Krujë prima di scegliere la coincidenza.",
       "transit": {
-        "title": "Con i mezzi pubblici (economico, ~2–2,5 h)",
-        "duration": "Tempo di viaggio totale: circa 2–2,5 ore",
-        "cost": "Costo stimato: ~600–900 ALL (ca. 6–9 €) a persona",
+        "title": "Navetta e bus per Krujë",
+        "duration": "Confermate entrambe le partenze",
+        "cost": "Verificate ciascuna tariffa",
         "steps": [
-          "Passo 1 – Navetta aeroportuale: prendi la navetta Rinas Express dal terminal arrivi al centro di Tirana (piazza Skanderbeg / terminal Non-Stop). Partenze circa ogni 30–60 min; il viaggio dura circa 40 min e costa ~300–400 ALL.",
-          "Passo 2 – Raggiungi il terminal nord: dal centro, prendi un breve taxi o bus urbano per il Terminal Nord di Tirana (Terminali i Autobusëve të Veriut). Conta circa 10–15 minuti.",
-          "Passo 3 – Furgon per Krujë: al terminal nord, sali su un furgon (minibus condiviso) per Krujë. Il viaggio dura circa 1 ora e costa ~200–250 ALL.",
-          "Passo 4 – A piedi fino al castello: nel centro di Krujë segui le indicazioni ‘Kalaja' e attraversa il bazar circa 10–15 minuti fino all'ingresso del castello."
+          "Consultate il sito dell’aeroporto per il servizio al terminal sud e nord nel giorno di arrivo.",
+          "Al terminal regionale confermate fermata, destinazione Krujë e ultimo ritorno.",
+          "A Krujë attraversate a piedi il bazar fino alla porta ad arco.",
+          "Dopo la porta cercate l’ingresso del museo scelto."
         ]
       },
       "drive": {
-        "title": "In taxi o auto a noleggio (~35–45 min)",
-        "duration": "Tempo di viaggio totale: circa 35–45 minuti",
-        "cost": "Tariffa taxi: circa 25–30 € (ca. 2.500–3.000 ALL); auto a noleggio a proprie spese",
+        "title": "Taxi o auto a noleggio",
+        "duration": "Considerate traffico e cammino finale",
+        "cost": "Concordate prima tariffa o condizioni",
         "steps": [
-          "Lascia l'aeroporto e prendi la SH52 verso la SH1 (autostrada Tirana–Durrës).",
-          "Segui la SH1 verso nord oltre Vorë, poi la diramazione SH38 segnalata per Krujë.",
-          "Prosegui sulla SH38 fino a Krujë; segui le indicazioni ‘Kalaja' verso i parcheggi del castello."
+          "Indicate al conducente l’accesso al castello o la fermata in città desiderata.",
+          "Seguite i parcheggi segnalati e concordate una discesa adatta se necessaria.",
+          "Verificate il cammino restante fino a porta e museo."
         ],
-        "note": "Nota stradale: la SH38 è una strada di montagna tortuosa con curve strette e traffico di camion – guida con prudenza, soprattutto con il bagnato. Il parcheggio a pagamento è disponibile vicino all'ingresso del castello e nel centro cittadino."
-      }
+        "note": "Confermate prima del viaggio le esigenze di accesso."
+      },
+      "sourceLabel": "Aeroporto di Tirana: informazioni autobus"
     }
   },
   "gallery": {

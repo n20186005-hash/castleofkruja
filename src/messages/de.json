@@ -169,6 +169,14 @@
       {
         "question": "Ist die Anlage für Rollstuhlfahrer zugänglich?",
         "answer": "Aufgrund des historischen Charakters der Anlage und der Kopfsteinpflasterwege kann die Zugänglichkeit für Rollstuhlfahrer schwierig sein."
+      },
+      {
+        "question": "Bezeichnet Krujë die Burg oder die Stadt?",
+        "answer": "Krujë ist die Stadt, Kalaja e Krujës die Burg darin. Wählen Sie Burg oder konkretes Museum als letztes Kartenziel."
+      },
+      {
+        "question": "Komme ich vom Basar direkt in ein Museum?",
+        "answer": "Gehen Sie zuerst zum gewölbten Burgtor und dann nach den Museumsschildern zum jeweiligen Eingang."
       }
     ]
   },
@@ -251,42 +259,43 @@
   "transport": {
     "title": "Anreise",
     "fromCenter": "Vom Stadtzentrum Tirana",
-    "fromCenterDesc": "Etwa 45 Minuten Fahrt oder mit dem Minibus (Furgon) ab Tirana. Nehmen Sie die SH1 nordwärts, dann auf die SH38 direkt nach Krujë.",
+    "fromCenterDesc": "Das Museumszentrum verweist Busreisende auf Tiranas Terminal Sheshi Shqiponja. Bestätigen Sie Haltestelle, Ziel Krujë und letzte Rückfahrt.",
     "fromStation": "Vom Zentrum Krujës",
-    "fromStationDesc": "Ein 10–15-minütiger Spaziergang den Hügel hinauf durch den historischen Alten Basar entlang der Kopfsteinpflaster-Promenade zum Burgeingang.",
+    "fromStationDesc": "Gehen Sie vom Zentrum über den Basar bergauf zum Burgtor und folgen Sie dann den Schildern Ihres Museums.",
     "fromAirport": "Vom Internationalen Flughafen Tirana",
-    "fromAirportDesc": "Etwa 30–40 Minuten mit Taxi oder Mietwagen. Nehmen Sie die SH52 zur SH1 und dann auf die SH38.",
+    "fromAirportDesc": "Prüfen Sie die aktuellen Flughafenbusse zum regionalen Süd- und Nordterminal und bestätigen Sie die Weiterfahrt nach Krujë.",
     "publicTransport": "Öffentliche Verkehrsmittel",
-    "publicTransportDesc": "Minibusse verkehren täglich häufig zwischen Tirana (Nordbus-Terminal) und Krujë. Die Fahrt dauert etwa 1 Stunde.",
+    "publicTransportDesc": "Bestätigen Sie vor der Abfahrt in Tirana Abfahrtsort, Rückfahrt und Ankunft in Krujë selbst oder nötige Anschlüsse.",
     "walking": "Zu Fuß",
-    "walkingDesc": "Im Zentrum von Krujë folgen Sie den Schildern Richtung ‚Kalaja' und gehen durch den Basar. Die Entfernung ist sehr kurz.",
+    "walkingDesc": "Gehen Sie durch den Basar zum Torbogen und weiter nach den Museumsschildern. Beachten Sie Pflaster und klären Sie Zugangsbedürfnisse vorab.",
     "driving": "Mit dem Auto",
-    "drivingDesc": "Folgen Sie den Schildern nach Krujë; es gibt mehrere gebührenpflichtige Parkplätze nahe dem Burgeingang und im Stadtzentrum.",
+    "drivingDesc": "Folgen Sie den Parkschildern und vereinbaren Sie gegebenenfalls einen geeigneten Ausstieg. Prüfen Sie den Fußweg zu Tor und Museum.",
     "airport": {
-      "title": "Vom Internationalen Flughafen Tirana (TIA) zur Burg",
-      "intro": "Der Internationale Flughafen Tirana Nënë Tereza (TIA) liegt etwa 18 km südlich von Krujë. Es gibt keinen direkten öffentlichen Bus, daher wählen die meisten Besucher eine verbundene Minibus-Route oder ein Taxi / Mietwagen.",
+      "title": "Ankunft am Flughafen und Weiterfahrt",
+      "intro": "Prüfen Sie Flughafenshuttle zum Regionalterminal und Krujë-Bus getrennt, bevor Sie den Anschluss wählen.",
       "transit": {
-        "title": "Mit öffentlichen Verkehrsmitteln (günstig, ~2–2,5 Std.)",
-        "duration": "Gesamtreisezeit: etwa 2–2,5 Stunden",
-        "cost": "Geschätzte Kosten: ~600–900 ALL (ca. 6–9 €) pro Person",
+        "title": "Shuttle und Krujë-Bus",
+        "duration": "Beide Abfahrten bestätigen",
+        "cost": "Tarife je Betreiber prüfen",
         "steps": [
-          "Schritt 1 – Flughafenshuttle: Nehmen Sie den Rinas-Express-Shuttlebus vom Ankunftsterminal ins Zentrum von Tirana (Skanderbeg-Platz / Non-Stop-Terminal). Abfahrten etwa alle 30–60 Min.; die Fahrt dauert etwa 40 Minuten und kostet ~300–400 ALL.",
-          "Schritt 2 – Zum Nordbus-Terminal: Vom Zentrum aus mit einem kurzen Taxi oder Stadtbus zum Tirana Nord Bus Terminal (Terminali i Autobusëve të Veriut). Rechnen Sie etwa 10–15 Minuten.",
-          "Schritt 3 – Furgon nach Krujë: Am Nord-Terminal steigen Sie in einen Furgon (geteilter Minibus) nach Krujë. Die Fahrt dauert etwa 1 Stunde und kostet ~200–250 ALL.",
-          "Schritt 4 – Zu Fuß zur Burg: Im Zentrum von Krujë folgen Sie den Schildern Richtung ‚Kalaja' und gehen durch den Basar etwa 10–15 Minuten zum Burgeingang."
+          "Prüfen Sie auf der Flughafenseite den Bus zum Süd- und Nordterminal für Ihren Ankunftstag.",
+          "Bestätigen Sie am Regionalterminal Haltestelle, Ziel Krujë und letzte Rückfahrt.",
+          "Gehen Sie in Krujë durch den Basar zum Burgtor.",
+          "Suchen Sie hinter dem Tor den eigenen Museumseingang."
         ]
       },
       "drive": {
-        "title": "Mit Taxi oder Mietwagen (~35–45 Min.)",
-        "duration": "Gesamtreisezeit: etwa 35–45 Minuten",
-        "cost": "Taxipreis: etwa 25–30 € (ca. 2.500–3.000 ALL); Mietwagen auf eigene Kosten",
+        "title": "Taxi oder Mietwagen",
+        "duration": "Verkehr und letzten Fußweg einplanen",
+        "cost": "Fahrpreis oder Mietbedingungen vorher klären",
         "steps": [
-          "Verlassen Sie den Flughafen und nehmen Sie die SH52 Richtung SH1 (Tirana–Durrës Autobahn).",
-          "Folgen Sie der SH1 nordwärts vorbei an Vorë, dann die Abzweigung SH38 beschildert nach Krujë.",
-          "Weiter auf der SH38 den Berg hinauf nach Krujë; folgen Sie den Schildern Richtung ‚Kalaja' zu den Parkplätzen der Burg."
+          "Nennen Sie dem Fahrer den gewünschten Burgzugang oder Stadthalt.",
+          "Folgen Sie Parkschildern und vereinbaren Sie gegebenenfalls einen geeigneten Ausstieg.",
+          "Prüfen Sie den verbleibenden Weg zu Tor und Museum."
         ],
-        "note": "Straßenhinweis: Die SH38 ist eine kurvenreiche Bergstraße mit scharfen Kurven und Lastverkehr – fahren Sie vorsichtig, besonders bei Nässe. Gebührenpflichtiges Parken ist nahe dem Burgeingang und im Stadtzentrum verfügbar."
-      }
+        "note": "Klären Sie Zugangsbedürfnisse vor der Reise."
+      },
+      "sourceLabel": "Flughafen Tirana: aktuelle Businformationen"
     }
   },
   "gallery": {

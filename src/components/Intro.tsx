@@ -1,6 +1,9 @@
-import { useTranslations, useMessages } from 'next-intl';
+import ArrivalStops from './ArrivalStops';
+import type { Locale } from '@/i18n/routing';
+import { useLocale, useTranslations, useMessages } from 'next-intl';
 
 export default function Intro() {
+  const locale = useLocale() as Locale;
   const t = useTranslations('intro');
   const ui = useTranslations('interface');
   const tSEO = useTranslations('seo');
@@ -64,6 +67,8 @@ export default function Intro() {
             {tSEO('surroundingCluster')}
           </p>
         </div>
+
+        <div className="mb-10"><ArrivalStops locale={locale} /></div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div
